@@ -1,0 +1,14 @@
+{
+  "id": "obsidian-bar",
+  "name": "Obsidian Bar",
+  "version": "1.0.0",
+  "description": "A vault file tree view for Obsidian",
+  "main": "main.js",
+  "author": "YipingGao",
+  "authorUrl": "https://github.com/YipingGao-HUST",
+  "license": "MIT",
+  "minAppVersion": "0.15.0",
+  "versions": {
+    "1.0.0": "1.0.0"
+  }
+}

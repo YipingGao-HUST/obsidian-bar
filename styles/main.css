@@ -1,0 +1,175 @@
+/* Vault Tree View Styles */
+
+.vault-tree-container {
+  height: 100%;
+  overflow-y: auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.vault-tree-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vault-tree-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-normal);
+}
+
+.vault-tree-tabs {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  justify-content: center;
+}
+
+.vault-tree-tab {
+  background: none;
+  border: 1px solid var(--background-modifier-border);
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: all 0.15s;
+}
+
+.vault-tree-tab:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.vault-tree-tab.active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.vault-tree-refresh-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.vault-tree-refresh-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.vault-tree-content {
+  padding: 8px 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Tree View Styles */
+.vault-tree-item {
+  display: flex;
+  align-items: center;
+  padding: 4px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  margin: 0 4px;
+  transition: background-color 0.1s;
+}
+
+.vault-tree-item:hover {
+  background: var(--background-modifier-hover);
+}
+
+.vault-tree-icon {
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.vault-tree-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vault-tree-folder {
+  font-weight: 500;
+  color: var(--text-normal);
+}
+
+.vault-tree-file {
+  color: var(--text-muted);
+}
+
+.vault-tree-file:hover {
+  color: var(--text-normal);
+  text-decoration: underline;
+}
+
+.vault-tree-empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 24px;
+  font-style: italic;
+}
+
+/* Recent View Styles */
+.vault-recent-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.vault-recent-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin: 0 4px;
+  transition: background-color 0.1s;
+}
+
+.vault-recent-item:hover {
+  background: var(--background-modifier-hover);
+}
+
+.vault-recent-rank {
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.vault-recent-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vault-recent-name:hover {
+  text-decoration: underline;
+}
+
+.vault-recent-path {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 200px;
+}
+
+.vault-recent-time {
+  white-space: nowrap;
+  margin-left: 12px;
+}

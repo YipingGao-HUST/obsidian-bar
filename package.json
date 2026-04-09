@@ -1,0 +1,23 @@
+{
+  "name": "obsidian-bar",
+  "version": "1.0.0",
+  "description": "A vault file tree view plugin for Obsidian",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "tsc -watch",
+    "build": "tsc"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "vault",
+    "tree"
+  ],
+  "author": "YipingGao",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "obsidian": "^1.12.3",
+    "typescript": "^6.0.2"
+  }
+}
